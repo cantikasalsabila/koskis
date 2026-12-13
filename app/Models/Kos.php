@@ -34,7 +34,7 @@ class Kos extends Model
     // 🔹 Relasi ke Facility (jika tabelnya ada)
     public function facilities()
     {
-        return $this->hasMany(fasilitas::class, 'kos_id');
+        return $this->hasMany(Fasilitas::class, 'kos_id');
     }
 
       /**
