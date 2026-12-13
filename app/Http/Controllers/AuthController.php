@@ -69,9 +69,6 @@ class AuthController extends Controller
         ]);
     }
 
-    /**
-     * Logout user (invalidate token)
-     */
     public function logout()
     {
         try {
@@ -82,9 +79,7 @@ class AuthController extends Controller
         }
     }
 
-    /**
-     * Refresh token
-     */
+ 
     public function refresh()
     {
         try {
@@ -99,9 +94,7 @@ class AuthController extends Controller
         }
     }
 
-    /**
-     * Dapatkan user saat ini
-     */
+   
     public function me()
     {
         try {
