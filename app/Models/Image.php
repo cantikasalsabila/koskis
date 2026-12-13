@@ -7,9 +7,8 @@ use Illuminate\Database\Eloquent\Model;
 
 class Image extends Model
 {
+    protected $table = 'kos_images';
     use HasFactory;
-
-    protected $table = 'images';
 
     protected $fillable = [
         'kos_id',
